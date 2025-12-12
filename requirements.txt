@@ -1,0 +1,5 @@
+Flask
+Flask-Login
+reportlab
+sqlite3-binary
+Bootstrap-Flask
